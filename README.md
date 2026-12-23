@@ -1,39 +1,42 @@
-# Hi there, I'm Manav Patel! 👋
+# 👋 Hi, I'm Manav Patel
 
 ### 🤖 AI/ML Engineer | 🐍 Python Developer | 🌐 Full Stack Web Developer
 
-Welcome to my GitHub profile! I'm passionate about building intelligent applications, developing software solutions, and exploring emerging technologies.
+**Engineering Intelligence. Building What's Next.**
 
-I have a strong interest in Artificial Intelligence, Machine Learning, Generative AI, and Python development. I enjoy transforming ideas into practical projects and continuously improving my technical skills.
+I'm a developer passionate about Artificial Intelligence, Machine Learning, Generative AI, Python development, and modern software engineering.
 
-🌐 **Explore my Portfolio:** [manav-patel-dev.netlify.app](https://manav-patel-dev.netlify.app/)
+I enjoy building intelligent applications, exploring emerging technologies, and turning ideas into practical software solutions.
+
+🌐 **Portfolio:** [manav-patel-dev.netlify.app](https://manav-patel-dev.netlify.app/)
 
 ---
 
 ## 🙋‍♂️ About Me
 
-- 🎓 Currently pursuing a Bachelor of Computer Applications (BCA) at Narshi Mehta University, Junagadh.
-- 🤖 Interested in Artificial Intelligence, Machine Learning, and Generative AI.
-- 🐍 Working with Python and exploring AI/ML technologies.
-- 💡 Learning and exploring LLMs, RAG, Agentic AI, and Prompt Engineering.
-- 🌐 Experienced in Full Stack Web Development using PHP, Laravel, and React.js.
+- 🎓 Pursuing Bachelor of Computer Applications (BCA) at Narshi Mehta University, Junagadh.
+- 🤖 Focused on Artificial Intelligence, Machine Learning, and Generative AI.
+- 🐍 Interested in Python development and AI-powered applications.
+- 🧠 Exploring LLMs, RAG, Agentic AI, and Prompt Engineering.
+- 🌐 Experienced in Full Stack Web Development.
 - 💼 Previously worked as a Full Stack Web Developer at Work24, Ahmedabad.
-- 🧠 Currently pursuing AI & Machine Learning training at Ahmedabad Computer Education.
-- 🚀 Passionate about continuous learning, problem-solving, and building innovative solutions.
+- 📚 Currently pursuing AI & Machine Learning training at Ahmedabad Computer Education.
+- 🚀 Always learning, experimenting, and building new things.
 
 ---
 
 ## 💻 Technical Skills
 
 **AI & Emerging Technologies**
-- Artificial Intelligence (AI)
-- Machine Learning (ML)
+- Artificial Intelligence
+- Machine Learning
 - Generative AI
 - Agentic AI
 - Prompt Engineering
 - Retrieval-Augmented Generation (RAG)
+- Large Language Models (LLMs)
 
-**Programming Languages & Development**
+**Programming & Web Development**
 - Python
 - PHP
 - JavaScript
@@ -53,7 +56,7 @@ I have a strong interest in Artificial Intelligence, Machine Learning, Generativ
 - MongoDB
 - Vector Databases
 
-**Tools & Platforms**
+**Development Tools**
 - Git & GitHub
 - Postman
 - Hoppscotch
@@ -62,34 +65,65 @@ I have a strong interest in Artificial Intelligence, Machine Learning, Generativ
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Things I've Built – Featured Projects
 
-### 🐾 PawVision AI – Dog & Cat Image Classification System
-- Developed an AI-powered image classification application to identify dogs and cats from uploaded images.
-- Applied machine learning and image processing techniques for image recognition.
-- Focused on automated and efficient pet image classification.
+Here are 8 projects from my development portfolio, covering AI/ML, Python, and Web Development.
+
+### 🤖 1. HireSmart AI – Intelligent Recruitment Assistant
+An AI-powered recruitment application designed to streamline candidate screening, analyze candidate information, and support job matching.
+
+**Technologies:** Python, FastAPI, HTML, CSS, MySQL.
+
+### 📄 2. PDF Chatbot
+An interactive PDF-based chatbot project focused on making document information easier to explore through conversational interaction.
+
+### 🐾 3. PawVision AI – Dog & Cat Image Classification
+An AI-based image classification system that identifies dogs and cats from uploaded images using machine learning and image processing.
 
 **Technologies:** Python, Machine Learning, Image Processing.
 
-### 🤖 HireSmart AI – Intelligent Recruitment Assistant
-- Developed an AI-powered recruitment assistant to streamline candidate screening and hiring.
-- Designed to analyze candidate information and match applicants with job requirements.
-- Focused on improving recruitment efficiency through AI-based automation.
+### 💬 4. AI Chatbot
+A conversational AI application designed to demonstrate chatbot functionality and interactive AI-powered communication.
 
-**Technologies:** Python, FastAPI, HTML, CSS, MySQL.
+### 🏫 5. Student Management Web Application
+A web-based application for managing student information through a frontend and backend architecture.
+
+### 📈 6. House Price Prediction
+A machine learning project focused on predicting house prices using Linear Regression.
+
+**Technologies:** Python, Machine Learning, Linear Regression.
+
+### 📚 7. Student Management System
+A Python-based application focused on student record management and basic data operations.
+
+### 🖼️ 8. AI-Based Image Classifier
+An image classification project exploring machine learning techniques for identifying and categorizing images.
 
 ---
 
 ## 💼 Professional Experience
 
-**Full Stack Web Developer | Work24, Ahmedabad**
+**Full Stack Web Developer – Work24, Ahmedabad**
 
 *March 2021 – June 2024*
 
 - Developed responsive web applications using PHP, Laravel, React.js, and Next.js.
-- Designed and integrated RESTful APIs for frontend and backend communication.
+- Designed and integrated RESTful APIs.
 - Worked with MySQL and MongoDB databases.
-- Implemented authentication, authorization, and role-based access control (RBAC).
+- Implemented authentication, authorization, and role-based access control.
+- Focused on application functionality, performance, and user experience.
+
+---
+
+## 🎓 Education
+
+**Bachelor of Computer Applications (BCA)**  
+Narshi Mehta University, Junagadh  
+Currently Pursuing
+
+**Senior Secondary Certificate (12th – NIOS)**  
+Krishna Science School, Keshod  
+Completed in 2021
 
 ---
 
@@ -97,43 +131,47 @@ I have a strong interest in Artificial Intelligence, Machine Learning, Generativ
 
 **AI & Machine Learning Training – Ahmedabad Computer Education**
 
-*June 2026 – Present*
+*June 26, 2026 – Present*
 
-- Hands-on learning in Python, Machine Learning, Neural Networks, TensorFlow, and PyTorch.
-- Exploring Generative AI, Agentic AI, RAG, Transformers, and Vector Databases.
-- Learning Prompt Engineering and modern AI development techniques.
-
----
-
-## 🎯 Areas of Interest
-
-- Artificial Intelligence & Machine Learning
-- Generative AI & Agentic AI
-- Large Language Models (LLMs)
-- Python Development
-- Full Stack Web Development
-- Software Development & Automation
-- AI-Powered Applications
+- Python, Machine Learning, and Neural Networks.
+- TensorFlow and PyTorch.
+- Generative AI and Agentic AI.
+- RAG, Transformers, and Vector Databases.
+- Prompt Engineering.
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ManavPatel7892&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ManavPatel7892&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 🤝 Connect With Me
-
-- 🌐 **Portfolio:** [Visit My Website](https://manav-patel-dev.netlify.app/)
-- 💼 **LinkedIn:** [Connect with Me](https://www.linkedin.com/in/manav-patel68)
-- 🐙 **GitHub:** [@ManavPatel7892](https://github.com/ManavPatel7892)
-- 📧 **Email:** [manav.patel.w@gmail.com](mailto:manav.patel.w@gmail.com)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ManavPatel7892&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManavPatel7892&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
 ---
 
-⭐ Thanks for visiting my GitHub profile!
+## 🎯 Current Focus
 
-I'm always excited to learn, collaborate, and build something meaningful with technology. Feel free to explore my repositories and connect with me!
+- Building AI-powered applications.
+- Exploring Generative AI and Agentic AI.
+- Improving Python and Machine Learning skills.
+- Learning modern AI frameworks and technologies.
+- Developing practical software projects.
+
+---
+
+## 🤝 Let's Connect
+
+- 🌐 **Portfolio:** https://manav-patel-dev.netlify.app/
+- 💼 **LinkedIn:** https://www.linkedin.com/in/manav-patel68
+- 🐙 **GitHub:** https://github.com/ManavPatel7892
+- 📧 **Email:** manav.patel.w@gmail.com
+- 📱 **Contact:** +91 76230 65161
+
+---
+
+⭐ **Thanks for visiting my GitHub profile!**
+
+I'm always open to learning opportunities, collaboration, and building innovative solutions with technology.
+
+**Let's connect and build something meaningful! 🚀**
